@@ -1,1 +1,3 @@
-# git-activity-Durano
+Durano, Keinth Nino A.
+BSIT-3
+I learned that Git is a version control system that helps track changes to files and manage different versions of a project, making collaboration easier and safer. It allows users to create branches, commit changes, and merge updates efficiently. GitHub, on the other hand, is an online platform that hosts Git repositories, enabling developers to store their projects, share code, and collaborate with others around the world. It also provides tools for issue tracking, pull requests, and project management, making teamwork on software development more organized and transparent.
